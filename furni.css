@@ -1,0 +1,41 @@
+*{
+    margin:0px;
+}
+.navbar{
+    background-color: lightgreen;
+    color: white;
+    display: flex;
+    height: 40px;
+    
+}
+.navtext{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:25px;
+}
+.navimg{
+    height: 50px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+   
+}
+.text{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    margin-left:15px;
+    gap:25px;
+}
+.bigimg{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    margin-top: 5px;
+    height: 600px;
+}
+body{
+    background-color:white;
+}
